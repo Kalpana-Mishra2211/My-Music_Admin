@@ -1,9 +1,9 @@
 import { Navigate } from "react-router-dom";
 
 const ProtectedRoute = ({ children }) => {
-  const token = localStorage.getItem("accessToken");
+  const admin = localStorage.getItem("admin");
 
-  if (!token) {
+  if (!admin) {
     return <Navigate to="/login" replace />;
   }
 

@@ -102,8 +102,6 @@ const ArtistProfileRequests = () => {
     };
   
 
-
-
   const handleRejectModel = (artist) => {
     setRejectingArtist(artist);
     setRejectionReason("");
@@ -156,7 +154,6 @@ const ArtistProfileRequests = () => {
 
   return (
     <>
-      {/* Header */}
       <div className="px-4 sm:px-6 lg:px-8 py-4">
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div>
@@ -568,6 +565,7 @@ const ArtistProfileRequests = () => {
         </div>
       )}
 
+     {showRejectModal &&
       <RejectionModal
         open={showRejectModal}
         title="Reject Profile Update"
@@ -582,7 +580,7 @@ const ArtistProfileRequests = () => {
         }}
         onSubmit={submitReject}
         loading={rejectLoading}
-      />
+      />}
     </>
   );
 };

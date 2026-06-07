@@ -228,7 +228,6 @@ const ArtistApproval = () => {
         </div>
       </div>
 
-      {/* Artists Table */}
       <div className="px-4 sm:px-6 lg:px-8 py-4">
         <div className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
           <div className="overflow-x-auto">
@@ -417,7 +416,8 @@ const ArtistApproval = () => {
       )}
 
 
-      <RejectionModal
+     {showRejectModal &&
+     <RejectionModal
         open={showRejectModal}
         title="Rejection Reason"
         reason={rejectionReason}
@@ -430,7 +430,7 @@ const ArtistApproval = () => {
         }}
         onSubmit={handleRejectSubmit}
         loading={loading}
-      />
+      />}
     </>
   );
 };

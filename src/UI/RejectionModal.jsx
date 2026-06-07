@@ -1,4 +1,4 @@
-import React from "react";
+import React, { memo } from "react";
 import {
   X,
   AlertTriangle,
@@ -37,7 +37,6 @@ const RejectionModal = ({
       <div className="bg-white rounded-2xl max-w-md w-full shadow-xl">
         <div className="p-6">
 
-          {/* Header */}
           <div className="flex items-center justify-between mb-4">
             <div className="flex items-center gap-2">
               <div className="bg-red-100 p-2 rounded-full">
@@ -56,7 +55,6 @@ const RejectionModal = ({
             </button>
           </div>
 
-          {/* Content */}
           <p className="text-gray-600 mb-3">
             Are you sure you want to reject {text}{" "}
             <strong>{userName}</strong>?
@@ -69,7 +67,6 @@ const RejectionModal = ({
             </p>
           </div>
 
-          {/* Reason */}
           <label className="block text-gray-700 mb-2 font-medium">
             Rejection Reason <span className="text-red-500">*</span>
           </label>
@@ -82,7 +79,6 @@ const RejectionModal = ({
             placeholder="Enter rejection reason..."
           />
 
-          {/* Actions */}
           <div className="flex gap-3 mt-5">
             <button
               onClick={handleClose}
@@ -117,4 +113,4 @@ const RejectionModal = ({
   );
 };
 
-export default RejectionModal;
+export default memo(RejectionModal);

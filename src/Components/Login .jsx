@@ -1,4 +1,3 @@
-// pages/Login.jsx
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import {
@@ -51,7 +50,6 @@ const Login = () => {
       [name]: value,
     }));
 
-    // clear field error
     setErrors((prev) => ({
       ...prev,
       [name]: "",
@@ -65,8 +63,8 @@ const Login = () => {
 
     const res = await dispatch(login(formData));
 console.log("res",res)
-    if (res?.payload?.accessToken) {
-      localStorage.setItem("accessToken", res.payload.accessToken);
+    if (res?.payload?.admin) {
+      // localStorage.setItem("accessToken", res.payload.accessToken);
       localStorage.setItem("admin", JSON.stringify(res.payload.admin));
       navigate("/dashboard");
     }

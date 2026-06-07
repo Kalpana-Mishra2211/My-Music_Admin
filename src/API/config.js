@@ -2,19 +2,11 @@ import axios from "axios";
 
 export const api = axios.create({
   baseURL: import.meta.env.VITE_API_URL,
+  withCredentials: true, // send cookies automatically
 });
 
 api.interceptors.request.use(
   (config) => {
-    const token = localStorage.getItem("accessToken");
-
-    const isAuthRoute =
-      config.url?.includes("/login") 
-
-    if (token && !isAuthRoute) {
-      config.headers.Authorization = `Bearer ${token}`;
-    }
-
     if (config.data instanceof FormData) {
       config.headers["Content-Type"] = "multipart/form-data";
     } else {
@@ -31,11 +23,9 @@ api.interceptors.response.use(
   (error) => {
     const status = error.response?.status;
 
-    // if (status === 401) {
-    //   localStorage.removeItem("accessToken");
-
-    //   window.location.href = "/"; 
-    // }
+    if (status === 401) {
+      window.location.href = "/login";
+    }
 
     return Promise.reject(error);
   }

@@ -1,4 +1,3 @@
-// pages/MusicList.jsx
 import React, { useEffect, useState } from "react";
 import {
   Music,

@@ -63,7 +63,6 @@ const Header = () => {
     <header className="bg-white border-b border-gray-200 sticky top-0 z-30">
       <div className="px-6 py-4">
         <div className="flex items-center justify-between">
-          {/* Logo and Brand */}
           <div className="flex items-center gap-4">
             <button 
               onClick={handleMenuClick}
@@ -84,7 +83,6 @@ const Header = () => {
             </div>
           </div>
 
-          {/* Search Bar */}
           <div className="hidden md:flex items-center flex-1 max-w-md mx-8">
             <div className="relative w-full">
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
@@ -98,15 +96,12 @@ const Header = () => {
             </div>
           </div>
 
-          {/* Right Section */}
           <div className="flex items-center gap-3">
-            {/* Admin Badge */}
             <div className="hidden sm:flex items-center gap-2 bg-purple-50 px-3 py-1.5 rounded-full">
               <Shield className="w-4 h-4 text-purple-600" />
               <span className="text-sm font-medium text-purple-700">Admin</span>
             </div>
 
-            {/* Notifications */}
             <div className="relative">
               <button
                 onClick={() => setShowNotifications(!showNotifications)}
@@ -118,7 +113,6 @@ const Header = () => {
                 )}
               </button>
 
-              {/* Notifications Dropdown */}
               {showNotifications && (
                 <div className="absolute right-0 mt-2 w-80 bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden z-50">
                   <div className="px-4 py-3 border-b border-gray-100">
@@ -155,15 +149,13 @@ const Header = () => {
               )}
             </div>
 
-            {/* Settings */}
-            <button 
+            {/* <button 
               onClick={handleSettingsClick}
               className="p-2 text-gray-600 hover:bg-gray-100 rounded-xl transition-colors"
             >
               <Settings className="w-5 h-5" />
-            </button>
+            </button> */}
 
-            {/* User Menu */}
             <div className="relative">
               <button
                 onClick={() => setShowUserMenu(!showUserMenu)}
@@ -178,7 +170,6 @@ const Header = () => {
                 </div>
               </button>
 
-              {/* User Dropdown */}
               {showUserMenu && (
                 <div className="absolute right-0 mt-2 w-56 bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden z-50">
                   <div className="px-4 py-3 border-b border-gray-100">
@@ -216,7 +207,6 @@ const Header = () => {
         </div>
       </div>
 
-      {/* Mobile Search Bar */}
       <div className="md:hidden px-6 pb-3">
         <div className="relative">
           <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />

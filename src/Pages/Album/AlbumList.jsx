@@ -29,7 +29,7 @@ const AlbumList = () => {
   const [showModal, setShowModal] = useState(false);
   const [showDeleteConfirm, setShowDeleteConfirm] = useState(false);
   const [albumToDelete, setAlbumToDelete] = useState(null);
-  const [showPlayModal, setShowPlayModal] = useState(false); // New state for play modal
+  const [showPlayModal, setShowPlayModal] = useState(false); 
   const [currentPage, setCurrentPage] = useState(1);
   const itemsPerPage = 5;
 
@@ -40,7 +40,6 @@ const AlbumList = () => {
     dispatch(getAlbumList());
   }, [dispatch]);
 
-  // Filter albums based on search term
   const filteredAlbums = (albumList || []).filter(album => {
     const matchesSearch = searchTerm === "" ||
       album?.title?.toLowerCase().includes(searchTerm.toLowerCase()) ||

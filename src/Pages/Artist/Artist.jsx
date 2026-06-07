@@ -276,46 +276,45 @@ const Artist = () => {
                 </div>
               </div>
 
-            <div>
-  <h4 className="text-sm font-semibold text-gray-700 mb-2">
-    Statistics
-  </h4>
+              <div>
+                <h4 className="text-sm font-semibold text-gray-700 mb-2">
+                  Statistics
+                </h4>
 
-  <div className="grid grid-cols-3 gap-3">
-    
-    {/* Songs */}
-    <div className="flex items-center gap-3 bg-purple-50 border border-purple-100 rounded-lg px-3 py-2">
-      <Music className="w-4 h-4 text-purple-600" />
-      <div>
-        <p className="text-sm font-semibold">
-          {selectedArtist?.artistProfile?.totalSongs || 0}
-        </p>
-        <p className="text-xs text-gray-500">Songs</p>
-      </div>
-    </div>
+                <div className="grid grid-cols-3 gap-3">
 
-    <div className="flex items-center gap-3 bg-blue-50 border border-blue-100 rounded-lg px-3 py-2">
-      <Mic className="w-4 h-4 text-blue-600" />
-      <div>
-        <p className="text-sm font-semibold">
-          {selectedArtist?.artistProfile?.totalAlbums || 0}
-        </p>
-        <p className="text-xs text-gray-500">Albums</p>
-      </div>
-    </div>
+                  <div className="flex items-center gap-3 bg-purple-50 border border-purple-100 rounded-lg px-3 py-2">
+                    <Music className="w-4 h-4 text-purple-600" />
+                    <div>
+                      <p className="text-sm font-semibold">
+                        {selectedArtist?.artistProfile?.totalSongs || 0}
+                      </p>
+                      <p className="text-xs text-gray-500">Songs</p>
+                    </div>
+                  </div>
 
-    <div className="flex items-center gap-3 bg-pink-50 border border-pink-100 rounded-lg px-3 py-2">
-      <Users className="w-4 h-4 text-pink-600" />
-      <div>
-        <p className="text-sm font-semibold">
-          {selectedArtist?.artistProfile?.followersCount || 0}
-        </p>
-        <p className="text-xs text-gray-500">Followers</p>
-      </div>
-    </div>
+                  <div className="flex items-center gap-3 bg-blue-50 border border-blue-100 rounded-lg px-3 py-2">
+                    <Mic className="w-4 h-4 text-blue-600" />
+                    <div>
+                      <p className="text-sm font-semibold">
+                        {selectedArtist?.artistProfile?.totalAlbums || 0}
+                      </p>
+                      <p className="text-xs text-gray-500">Albums</p>
+                    </div>
+                  </div>
 
-  </div>
-</div>
+                  <div className="flex items-center gap-3 bg-pink-50 border border-pink-100 rounded-lg px-3 py-2">
+                    <Users className="w-4 h-4 text-pink-600" />
+                    <div>
+                      <p className="text-sm font-semibold">
+                        {selectedArtist?.artistProfile?.followersCount || 0}
+                      </p>
+                      <p className="text-xs text-gray-500">Followers</p>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
 
               <div>
                 <h4 className="text-sm font-semibold text-gray-700 mb-2">Contact</h4>

@@ -10,10 +10,10 @@ import {
   Headphones,
   X,
   Menu,
-  User2,
-  Mic,
   RefreshCw,
-  Album
+  Album,
+  Mic,
+  User2
 } from "lucide-react";
 import { useState, useEffect } from "react";
 
@@ -99,7 +99,6 @@ const Sidebar = () => {
   };
 
   const handleLogout = () => {
-    localStorage.removeItem("accessToken");
     localStorage.removeItem("admin");
     window.location.href = "/login";
   };
@@ -157,7 +156,7 @@ const Sidebar = () => {
         )}
       </div>
 
-      <nav className="flex-1 py-4 sm:py-6 overflow-y-auto">
+      <nav className="flex-1 py-4 sm:py-6">
         <div className="px-2 sm:px-3 space-y-1 sm:space-y-2">
           {navItems.map((item) => (
             <Link
@@ -220,7 +219,7 @@ const Sidebar = () => {
                 </p>
               </div>
 
-              <Settings className="w-3 h-3 sm:w-4 sm:h-4 text-gray-400 cursor-pointer hover:text-white transition flex-shrink-0" />
+              {/* <Settings className="w-3 h-3 sm:w-4 sm:h-4 text-gray-400 cursor-pointer hover:text-white transition flex-shrink-0" /> */}
             </div>
           </div>
         )}

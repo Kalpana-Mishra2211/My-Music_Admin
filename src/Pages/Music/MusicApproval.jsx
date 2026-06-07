@@ -1,4 +1,3 @@
-// pages/MusicApproval.jsx
 import { useEffect, useState } from "react";
 import {
   CheckCircle,
@@ -398,20 +397,21 @@ const MusicApproval = () => {
         </div>
       )}
 
-      <RejectionModal
-        open={showRejectModal}
-        title="Rejection Reason"
-        reason={rejectionReason}
-        text="this song"
-        setReason={setRejectionReason}
-        onClose={() => {
-          setShowRejectModal(false);
-          setRejectionReason("");
-          setRejectingMusicId(null);
-        }}
-        onSubmit={handleRejectSubmit}
-        loading={loading}
-      />
+      {showRejectModal &&
+        <RejectionModal
+          open={showRejectModal}
+          title="Rejection Reason"
+          reason={rejectionReason}
+          text="this song"
+          setReason={setRejectionReason}
+          onClose={() => {
+            setShowRejectModal(false);
+            setRejectionReason("");
+            setRejectingMusicId(null);
+          }}
+          onSubmit={handleRejectSubmit}
+          loading={loading}
+        />}
     </>
   );
 };
